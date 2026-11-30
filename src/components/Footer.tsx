@@ -1,4 +1,4 @@
-import { ArrowUp, Download } from 'lucide-react';
+import { ArrowUp, Download, Github, Linkedin } from 'lucide-react';
 import { PROFILE, RESUME_DOWNLOAD_FILENAME, RESUME_PDF_PATH } from '../data/portfolioData';
 import { triggerResumeDownload } from '../utils/downloadResume';
 
@@ -32,6 +32,24 @@ export default function Footer() {
           </a>
           <a href="#portfolio" className="hover:text-white transition-colors">
             Portfolio
+          </a>
+          <a
+            href={PROFILE.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
+          >
+            <Github className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>GitHub</span>
+          </a>
+          <a
+            href={PROFILE.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
+          >
+            <Linkedin className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>LinkedIn</span>
           </a>
           <a
             href={RESUME_PDF_PATH}

@@ -5,8 +5,10 @@ import {
   Copy,
   FileText,
   FolderKanban,
+  Github,
   Home,
   Layers,
+  Linkedin,
   Mail,
   Phone,
   Send,
@@ -91,6 +93,26 @@ export default function Sidebar({ activeSection }: SidebarProps) {
               className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-800/90 text-slate-300 transition-colors hover:bg-blue-600 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href={PROFILE.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit GitHub"
+              title="GitHub"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-800/90 text-slate-300 transition-colors hover:bg-blue-600 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+            >
+              <Github className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href={PROFILE.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit LinkedIn"
+              title="LinkedIn"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-800/90 text-slate-300 transition-colors hover:bg-blue-600 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+            >
+              <Linkedin className="h-4 w-4" aria-hidden="true" />
             </a>
             <button
               type="button"

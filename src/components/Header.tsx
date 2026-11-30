@@ -5,7 +5,9 @@ import {
   Download,
   FileText,
   FolderKanban,
+  Github,
   Home,
+  Linkedin,
   Layers,
   Mail,
   Menu,
@@ -200,6 +202,26 @@ export default function Header({ activeSection }: HeaderProps) {
           {/* Mobile Drawer Quick Contact & Theme Info */}
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border-subtle)] pt-4 text-xs text-[var(--text-muted)]">
             <div className="flex items-center gap-4">
+              <a
+                href={PROFILE.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit GitHub"
+                className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--accent-text)]"
+              >
+                <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>GitHub</span>
+              </a>
+              <a
+                href={PROFILE.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit LinkedIn"
+                className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--accent-text)]"
+              >
+                <Linkedin className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>LinkedIn</span>
+              </a>
               <a
                 href={`mailto:${PROFILE.email}`}
                 className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--accent-text)]"

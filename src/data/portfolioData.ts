@@ -2,11 +2,11 @@ export const RESUME_PDF_PATH = '/assets/aistudio/kazungu_cv-1__1__65678af7.pdf';
 export const RESUME_DOWNLOAD_FILENAME = 'Thomas_Kazungu_Kenga_CV.pdf';
 
 export const IMAGES = {
-  heroBackdrop: '/src/assets/images/hero_developer_studio_1794822704906.jpg',
-  portrait: 'src/assets/images/WhatsApp Image 2026-08-11 at 15.45.42.jpeg',
+  heroBackdrop: '/src/assets/images/background.jpeg',
+  portrait: '/src/assets/images/kazungu.jpeg',
   fullstack: '/src/assets/images/showcase_fullstack_mern_1794822705637.jpg',
   awsCloud: '/src/assets/images/showcase_aws_cloud_1794822706262.jpg',
-  bootcamp: '/src/assets/images/showcase_bootcamp_mentorship_1794822707102.jpg',
+  bootcamp: '/src/assets/images/background.jpeg',
   brandDesign: '/src/assets/images/showcase_brand_design_1794822708870.jpg',
 } as const;
 
@@ -17,6 +17,8 @@ export interface ProfileInfo {
   location: string;
   email: string;
   phone: string;
+  github: string;
+  linkedin: string;
   educationShort: string;
   certificationShort: string;
   summary: string;
@@ -79,6 +81,8 @@ export const PROFILE: ProfileInfo = {
   location: 'Nairobi, Kenya',
   email: 'kazunguthomas702@gmail.com',
   phone: '0743639404',
+  github: 'https://github.com/',
+  linkedin: 'https://linkedin.com/in/thomas-kazungu/',
   educationShort: "Murang'a University of Technology — ICT",
   certificationShort: 'AWS Certified Cloud Practitioner (Data Alma)',
   summary:
@@ -309,7 +313,7 @@ export const PROJECTS: ProjectShowcase[] = [
     ],
     stack: ['Code Review', 'Clean Code', 'MS Office Suite', 'ICT Lab Ops'],
     imageUrl: IMAGES.bootcamp,
-    imageAlt: 'Software development trainer mentoring a learner beside a laptop in a daylight coding bootcamp studio',
+    imageAlt: 'Graduates posing together outside a training institution',
   },
   {
     id: 'dekas-brand-print',

@@ -39,7 +39,7 @@ export default function Hero() {
         {!bgError ? (
           <img
             src={IMAGES.heroBackdrop}
-            alt="Software developer workspace at twilight"
+            alt="Graduates gathered outside a training institution"
             referrerPolicy="no-referrer"
             onError={() => setBgError(true)}
             className="absolute inset-0 h-full w-full object-cover object-center"
