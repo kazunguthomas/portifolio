@@ -1,13 +1,20 @@
+import awsCloudImage from '../assets/images/showcase_aws_cloud_1794822706262.jpg';
+import backgroundImage from '../assets/images/background.jpeg';
+import brandDesignImage from '../assets/images/showcase_brand_design_1794822708870.jpg';
+import fullstackImage from '../assets/images/showcase_fullstack_mern_1794822705637.jpg';
+import bootcampImage from '../assets/images/showcase_bootcamp_mentorship_1794822707102.jpg';
+import portraitImage from '../assets/images/kazungu.jpeg';
+
 export const RESUME_PDF_PATH = '/assets/aistudio/kazungu_cv-1__1__65678af7.pdf';
 export const RESUME_DOWNLOAD_FILENAME = 'Thomas_Kazungu_Kenga_CV.pdf';
 
 export const IMAGES = {
-  heroBackdrop: '/src/assets/images/background.jpeg',
-  portrait: '/src/assets/images/kazungu.jpeg',
-  fullstack: '/src/assets/images/showcase_fullstack_mern_1794822705637.jpg',
-  awsCloud: '/src/assets/images/showcase_aws_cloud_1794822706262.jpg',
-  bootcamp: '/src/assets/images/background.jpeg',
-  brandDesign: '/src/assets/images/showcase_brand_design_1794822708870.jpg',
+  heroBackdrop: backgroundImage,
+  portrait: portraitImage,
+  fullstack: fullstackImage,
+  awsCloud: awsCloudImage,
+  bootcamp: backgroundImage,
+  brandDesign: brandDesignImage,
 } as const;
 
 export interface ProfileInfo {
